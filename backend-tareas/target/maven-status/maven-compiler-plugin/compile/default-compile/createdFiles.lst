@@ -1,0 +1,5 @@
+com\example\backendtareas\repository\TareaRepository.class
+com\example\backendtareas\BackendTareasApplication.class
+com\example\backendtareas\controller\TareaController.class
+com\example\backendtareas\model\Tarea.class
+com\example\backendtareas\service\TareaService.class
